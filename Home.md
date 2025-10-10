@@ -1,1 +1,1 @@
-Welcome to the hyokaproject wiki!
+Welcome to the hyokaproject [wiki](https://github.com/takkii/hyokaproject/wiki/manual)!
