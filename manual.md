@@ -1,5 +1,7 @@
 ### 実装済み
 
+※ [環境構築](https://github.com/takkii/hyokaproject/tree/main/wiki)
+
 - [x] バックエンド実装から、顔写真の比較と精度評価をする。
 - [x] 精度評価、結果の検証と動作確認をする。
 - [x] bootstrapをレイアウトに適用する。
